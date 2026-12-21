@@ -45,7 +45,7 @@ and a low/medium/high lock-in rating with its reason.
 Requires Python 3.10+. No dependencies to install.
 
 ```bash
-make test        # 32 tests
+make test        # 38 tests
 make demo        # same web API planned on all three clouds
 make validate    # catalog completeness + template checks
 make catalog     # the 24-service map as a table
@@ -126,7 +126,7 @@ for a real account.
 
 Measured 21 December 2026, Python 3.12, single machine:
 
-- Tests: **32 passed** (`make test`, standard-library `unittest`):
+- Tests: **38 passed** (`make test`, standard-library `unittest`):
   catalog completeness (24 = 3 providers × 8 categories), planner
   shapes (containers / serverless-only / VMs / static site), warnings,
   validation errors, CLI output in table/Markdown/JSON, template
@@ -169,3 +169,10 @@ templates/        terraform/{aws,azure,gcp}
 docs/             architecture, cost-and-risk, using-templates, decisions
 scripts/          demo.py, validate_templates.py
 ```
+
+## Free-tier planning
+
+Qualitative free-tier notes per category and a report that flags
+designs that cannot stay free — see
+[docs/FREE_TIER.md](docs/FREE_TIER.md). No prices, as everywhere in
+this project.
