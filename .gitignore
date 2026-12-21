@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+# Terraform state and local files can contain sensitive values.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+# Kubernetes secrets must never be committed.
+*secret*.yaml
+!templates/kubernetes/base/configmap.yaml

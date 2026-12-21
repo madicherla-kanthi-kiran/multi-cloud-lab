@@ -1,0 +1,22 @@
+# CONCEPT TEMPLATE — replace the host and add TLS (cert-manager or the
+# cloud's managed certificates) before any real use.
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: app
+  annotations:
+    # Requires an ingress controller (for example ingress-nginx or
+    # the AKS application routing add-on) installed in the cluster.
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: app.example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: app
+                port:
+                  name: http

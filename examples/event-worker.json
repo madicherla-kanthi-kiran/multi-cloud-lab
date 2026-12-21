@@ -1,0 +1,15 @@
+{
+  "availability": "multi-zone",
+  "budget_posture": "minimise",
+  "data_sensitivity": "public",
+  "name": "image-thumbnail-worker",
+  "needs_containers": false,
+  "needs_database": false,
+  "needs_object_storage": true,
+  "needs_serverless": true,
+  "providers": [
+    "gcp"
+  ],
+  "scale": "small",
+  "workload": "event-driven"
+}

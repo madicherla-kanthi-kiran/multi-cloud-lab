@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-cloud-lab"
+version = "0.1.0"
+description = "Map AWS/Azure/GCP services and plan architectures locally; no cloud accounts, credentials or prices."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+multicloud = "multicloud.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

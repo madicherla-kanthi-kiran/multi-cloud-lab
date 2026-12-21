@@ -1,0 +1,10 @@
+# CONCEPT TEMPLATE — Amazon EKS overlay. Do not apply unchanged.
+# Identity: IRSA binds the pod service account to an IAM role.
+# Storage: use the EBS CSI driver StorageClass (gp3) for PVCs.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - ../../base
+  - ingress.yaml
+patches:
+  - path: patch-serviceaccount.yaml

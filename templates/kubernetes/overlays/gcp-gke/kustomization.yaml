@@ -1,0 +1,10 @@
+# CONCEPT TEMPLATE — Google GKE overlay. Do not apply unchanged.
+# Identity: Workload Identity maps the pod service account to a
+# Google service account. Storage: pd-balanced StorageClass for PVCs.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - ../../base
+  - ingress.yaml
+patches:
+  - path: patch-serviceaccount.yaml

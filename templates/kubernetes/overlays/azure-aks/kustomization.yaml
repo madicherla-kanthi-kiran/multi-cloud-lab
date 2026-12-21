@@ -1,0 +1,11 @@
+# CONCEPT TEMPLATE — Azure AKS overlay. Do not apply unchanged.
+# Identity: Microsoft Entra workload identity (OIDC federation).
+# Storage: use the Azure Disk CSI StorageClass (managed-csi) for PVCs.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - ../../base
+  - ingress.yaml
+patches:
+  - path: patch-serviceaccount.yaml
+  - path: patch-deployment.yaml

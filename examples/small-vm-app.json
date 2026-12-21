@@ -1,0 +1,15 @@
+{
+  "availability": "single-zone",
+  "budget_posture": "minimise",
+  "data_sensitivity": "confidential",
+  "name": "internal-reporting-app",
+  "needs_containers": false,
+  "needs_database": true,
+  "needs_object_storage": false,
+  "needs_serverless": false,
+  "providers": [
+    "azure"
+  ],
+  "scale": "small",
+  "workload": "web-api"
+}

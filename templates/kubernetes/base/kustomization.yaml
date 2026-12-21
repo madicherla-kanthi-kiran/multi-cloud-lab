@@ -1,0 +1,14 @@
+# CONCEPT TEMPLATE — learning reference only. Do not apply unchanged.
+# Cloud-neutral base; per-cloud differences live in ../overlays/.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - deployment.yaml
+  - service.yaml
+  - configmap.yaml
+  - hpa.yaml
+  - pdb.yaml
+  - networkpolicy.yaml
+commonLabels:
+  app.kubernetes.io/name: multicloud-lab-app
+  app.kubernetes.io/part-of: multi-cloud-lab

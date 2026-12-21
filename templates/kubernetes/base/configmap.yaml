@@ -1,0 +1,11 @@
+# Non-secret configuration only. Anything sensitive belongs in the
+# cloud secrets manager, delivered at runtime.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+data:
+  APP_ENV: "dev"
+  LOG_LEVEL: "info"
+  # Set per environment in the overlay, for example:
+  # DATABASE_HOST: "replace-with-managed-postgres-endpoint"

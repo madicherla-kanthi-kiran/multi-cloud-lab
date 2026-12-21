@@ -1,0 +1,17 @@
+{
+  "availability": "multi-zone",
+  "budget_posture": "balanced",
+  "data_sensitivity": "internal",
+  "name": "orders-web-api",
+  "needs_containers": true,
+  "needs_database": true,
+  "needs_object_storage": true,
+  "needs_serverless": true,
+  "providers": [
+    "aws",
+    "azure",
+    "gcp"
+  ],
+  "scale": "medium",
+  "workload": "web-api"
+}
